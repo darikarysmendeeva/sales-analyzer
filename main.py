@@ -14,3 +14,4 @@ def count_sales(sales):
     return  len(sales)
 sales_count = count_sales(sales)
 print(sales_count)
+# Программа для анализа продаж
