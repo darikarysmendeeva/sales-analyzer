@@ -9,3 +9,8 @@ def find_max_sale(sales):
     return max(sales)
 max_sale = find_max_sale(sales)
 print(max_sale)
+
+def count_sales(sales):
+    return  len(sales)
+sales_count = count_sales(sales)
+print(sales_count)
